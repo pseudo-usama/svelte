@@ -1,5 +1,17 @@
 # svelte
 
+## 5.59.3
+
+### Patch Changes
+
+- fix: preserve function-valued spread attributes with custom renderers ([#19433](https://github.com/sveltejs/svelte/pull/19433))
+
+- fix: make `svelte/internal/init-operations` a noop on the server ([#19449](https://github.com/sveltejs/svelte/pull/19449))
+
+- fix: keep hydrating after a boundary catches an error from a mismatched block ([#19021](https://github.com/sveltejs/svelte/pull/19021))
+
+- perf: tree-shake async-only code out of apps that don't use `experimental.async` ([#19422](https://github.com/sveltejs/svelte/pull/19422))
+
 ## 5.59.2
 
 ### Patch Changes
